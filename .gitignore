@@ -1,0 +1,6 @@
+*.exe
+*.o
+.idea/
+.DS_Store
+crime_system
+/Visual Studio Project Folder/
